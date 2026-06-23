@@ -1,0 +1,600 @@
+﻿.site-shell {
+  position: relative;
+  min-height: 100vh;
+  overflow: hidden;
+  background:
+    linear-gradient(180deg, #f4efe6 0%, #efe9de 42rem, #ebe4d8 100%),
+    #f2eee5;
+}
+
+.below-hero-rays {
+  position: absolute;
+  top: 92vh;
+  right: 0;
+  z-index: 0;
+  width: 78vw;
+  height: 1180px;
+  opacity: 0.9;
+  mix-blend-mode: multiply;
+  pointer-events: none;
+}
+
+.hero-section,
+.section-frame,
+.closing-inner {
+  position: relative;
+  z-index: 1;
+  width: min(1700px, calc(100vw - 96px));
+  margin: 0 auto;
+}
+
+.hero-section {
+  position: relative;
+  display: flex;
+  min-height: 100vh;
+  flex-direction: column;
+  padding: 26px 0 58px;
+  color: #14120f;
+}
+
+.nav-bar {
+  position: relative;
+  z-index: 4;
+  display: grid;
+  grid-template-columns: 180px 1fr 56px;
+  align-items: center;
+  height: 42px;
+  color: rgba(20, 18, 15, 0.76);
+  font-size: 11px;
+  font-weight: 300;
+  letter-spacing: 0.08em;
+}
+
+.brand-mark {
+  white-space: nowrap;
+}
+
+.nav-links {
+  display: flex;
+  justify-content: center;
+  gap: 42px;
+}
+
+.nav-links a {
+  transition: opacity 180ms ease;
+}
+
+.nav-links a:hover {
+  opacity: 0.55;
+}
+
+.menu-mark {
+  display: inline-flex;
+  width: 32px;
+  flex-direction: column;
+  gap: 5px;
+  justify-self: end;
+}
+
+.menu-mark span {
+  display: block;
+  height: 1px;
+  background: rgba(20, 18, 15, 0.78);
+}
+
+.hero-stage {
+  position: relative;
+  flex: 1;
+  min-height: 690px;
+}
+
+.hero-media {
+  position: absolute;
+  inset: 8.5% 0 auto auto;
+  width: 77.5%;
+  height: 73.5%;
+  overflow: hidden;
+  background: #096f86;
+  box-shadow: 0 34px 92px rgba(34, 60, 63, 0.12);
+}
+
+.hero-media::before,
+.hero-media::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  z-index: 2;
+  pointer-events: none;
+}
+
+.hero-media::before {
+  background:
+    linear-gradient(90deg, rgba(244, 239, 230, 0.02), transparent 36%),
+    linear-gradient(180deg, rgba(255, 240, 216, 0.16), rgba(0, 73, 92, 0.16));
+}
+
+.hero-media::after {
+  background-image:
+    radial-gradient(circle, rgba(255, 255, 255, 0.55) 0 1px, transparent 1px),
+    linear-gradient(115deg, transparent 0 46%, rgba(255, 248, 226, 0.18) 47%, transparent 53%);
+  background-size: 34px 34px, 100% 100%;
+  opacity: 0.32;
+}
+
+.hero-video,
+.hero-fallback {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.hero-video {
+  z-index: 1;
+  opacity: 0.9;
+  filter: saturate(1.04) contrast(0.9) brightness(1.08) blur(1.8px);
+  transform: scale(1.03);
+}
+
+.hero-fallback {
+  z-index: 0;
+  background:
+    radial-gradient(ellipse at 60% 16%, rgba(255, 224, 189, 0.7), transparent 30%),
+    radial-gradient(ellipse at 28% 46%, rgba(254, 237, 177, 0.7), transparent 28%),
+    radial-gradient(ellipse at 82% 18%, rgba(242, 184, 183, 0.55), transparent 28%),
+    linear-gradient(135deg, #006f8c, #087991 54%, #115170);
+}
+
+.hero-content {
+  position: absolute;
+  left: 0;
+  top: 43%;
+  z-index: 3;
+  max-width: 1120px;
+  transform: translateY(-50%);
+}
+
+.eyebrow,
+.section-kicker {
+  margin: 0;
+  color: rgba(20, 18, 15, 0.66);
+  font-size: 11px;
+  font-weight: 300;
+  letter-spacing: 0.22em;
+}
+
+.hero-content .eyebrow {
+  font-size: 18px;
+  letter-spacing: 0.16em;
+}
+
+.hero-content h1 {
+  margin: 16px 0 10px;
+  color: #0e0c0a;
+  font-family:
+    'Noto Serif SC', 'Source Han Serif SC', 'Songti SC', SimSun, serif;
+  font-size: clamp(132px, 13vw, 224px);
+  font-weight: 300;
+  line-height: 0.92;
+  letter-spacing: 0.2em;
+  white-space: nowrap;
+  overflow: hidden;
+}
+
+.hero-title-char {
+  display: inline-block;
+}
+
+.hero-actions {
+  display: flex;
+  align-items: center;
+  gap: 24px;
+  margin-top: 34px;
+}
+
+.hero-actions a {
+  position: relative;
+  display: inline-flex;
+  height: 44px;
+  align-items: center;
+  border: 1px solid rgba(20, 18, 15, 0.2);
+  border-radius: 999px;
+  padding: 0 22px;
+  overflow: hidden;
+  color: #14120f;
+  font-size: 13px;
+  font-weight: 300;
+  transition: border-color 180ms ease, color 180ms ease, background 180ms ease;
+}
+
+.hero-actions a::before,
+.closing-actions a::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  background: #14120f;
+  transform: scaleX(0);
+  transform-origin: left;
+  transition: transform 240ms ease;
+}
+
+.hero-actions a:hover {
+  border-color: #14120f;
+  color: #f4efe6;
+}
+
+.hero-actions a:hover::before,
+.closing-actions a:hover::before {
+  transform: scaleX(1);
+}
+
+.section-frame {
+  padding: 132px 0;
+  border-top: 1px solid rgba(20, 18, 15, 0.11);
+}
+
+.profile-section {
+  display: grid;
+  grid-template-columns: minmax(420px, 0.75fr) 1fr;
+  gap: 86px;
+  align-items: center;
+}
+
+.portrait-panel {
+  position: relative;
+  min-height: 660px;
+  border: 1px solid rgba(20, 18, 15, 0.12);
+  background:
+    linear-gradient(160deg, rgba(255, 255, 255, 0.34), transparent 34%),
+    rgba(255, 255, 255, 0.2);
+  overflow: hidden;
+}
+
+.portrait-orbit {
+  position: absolute;
+  inset: 70px;
+  border: 1px solid rgba(20, 18, 15, 0.1);
+  border-radius: 50%;
+}
+
+.portrait-orbit span {
+  position: absolute;
+  inset: 12%;
+  border: 1px solid rgba(20, 18, 15, 0.08);
+  border-radius: 46% 54% 52% 48%;
+  transform: rotate(calc(var(--i, 1) * 24deg));
+}
+
+.portrait-orbit span:nth-child(2) {
+  --i: 2;
+  inset: 22%;
+}
+
+.portrait-orbit span:nth-child(3) {
+  --i: 3;
+  inset: 34%;
+}
+
+.portrait-card {
+  position: absolute;
+  inset: auto 54px 54px;
+  display: flex;
+  min-height: 390px;
+  flex-direction: column;
+  justify-content: flex-end;
+  border: 1px solid rgba(20, 18, 15, 0.13);
+  padding: 36px;
+  background:
+    linear-gradient(180deg, transparent 0%, rgba(246, 236, 218, 0.82) 66%),
+    radial-gradient(circle at 54% 30%, rgba(247, 221, 173, 0.6), transparent 17rem),
+    #087d92;
+}
+
+.portrait-initials {
+  color: #11100d;
+  font-family:
+    'Noto Serif SC', 'Source Han Serif SC', 'Songti SC', SimSun, serif;
+  font-size: 118px;
+  font-weight: 300;
+  line-height: 0.92;
+  letter-spacing: 0.16em;
+}
+
+.portrait-card p {
+  margin: 18px 0 0;
+  color: rgba(20, 18, 15, 0.54);
+}
+
+.profile-copy h2,
+.section-heading h2,
+.closing-section h2 {
+  max-width: 980px;
+  margin: 14px 0 0;
+  color: #171410;
+  font-family:
+    'Noto Serif SC', 'Source Han Serif SC', 'Songti SC', SimSun, serif;
+  font-size: 54px;
+  font-weight: 300;
+  line-height: 1.18;
+  letter-spacing: 0.02em;
+}
+
+.profile-copy > p:not(.section-kicker) {
+  max-width: 900px;
+  margin: 28px 0 0;
+  color: rgba(20, 18, 15, 0.6);
+  font-size: 17px;
+  font-weight: 300;
+  line-height: 1.95;
+}
+
+.contact-grid,
+.stats-grid,
+.strength-grid {
+  display: grid;
+  gap: 14px;
+}
+
+.contact-grid {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  margin-top: 34px;
+}
+
+.contact-grid a,
+.contact-grid span {
+  border-bottom: 1px solid rgba(20, 18, 15, 0.14);
+  padding: 0 0 15px;
+  color: rgba(20, 18, 15, 0.62);
+  font-size: 14px;
+  font-weight: 300;
+}
+
+.stats-grid {
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  margin-top: 52px;
+}
+
+.stat-card,
+.strength-card,
+.project-card {
+  border: 1px solid rgba(20, 18, 15, 0.12);
+  background: rgba(255, 255, 255, 0.2);
+}
+
+.stat-card {
+  min-height: 156px;
+  padding: 24px;
+}
+
+.stat-card strong {
+  display: block;
+  color: #14120f;
+  font-family:
+    'Noto Serif SC', 'Source Han Serif SC', 'Songti SC', SimSun, serif;
+  font-size: 46px;
+  font-weight: 300;
+  line-height: 1;
+}
+
+.stat-card span {
+  display: block;
+  margin-top: 22px;
+  color: rgba(20, 18, 15, 0.54);
+  font-size: 13px;
+  line-height: 1.45;
+}
+
+.section-heading {
+  display: flex;
+  align-items: end;
+  justify-content: space-between;
+  gap: 48px;
+  margin-bottom: 54px;
+}
+
+.section-heading h2 {
+  max-width: 920px;
+  margin-left: auto;
+  text-align: right;
+}
+
+.project-grid {
+  display: grid;
+  grid-template-columns: 1.08fr 0.92fr;
+  gap: 20px;
+}
+
+.project-card {
+  min-height: 680px;
+}
+
+.project-card.border-glow-card {
+  background: rgba(255, 255, 255, 0.24);
+}
+
+.project-card:first-child {
+  grid-row: span 2;
+}
+
+.project-card:not(:first-child) {
+  min-height: 330px;
+}
+
+.project-visual {
+  position: relative;
+  min-height: 460px;
+  overflow: hidden;
+  background: #087a8f;
+}
+
+.project-card:not(:first-child) .project-visual {
+  min-height: 205px;
+}
+
+.project-visual::before,
+.project-visual::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+}
+
+.project-visual::before {
+  background:
+    radial-gradient(ellipse at 42% 20%, rgba(255, 235, 190, 0.58), transparent 25%),
+    radial-gradient(ellipse at 86% 8%, rgba(240, 184, 182, 0.42), transparent 26%),
+    repeating-linear-gradient(90deg, rgba(255, 250, 238, 0.18) 0 1px, transparent 1px 94px),
+    repeating-linear-gradient(0deg, rgba(255, 250, 238, 0.12) 0 1px, transparent 1px 94px);
+  filter: blur(0.3px);
+}
+
+.project-visual::after {
+  width: 58%;
+  margin-left: auto;
+  background:
+    linear-gradient(180deg, rgba(9, 89, 108, 0), rgba(9, 89, 108, 0.42)),
+    radial-gradient(circle at 48% 48%, rgba(255, 248, 230, 0.36), transparent 12rem);
+  transform: skewX(-10deg);
+}
+
+.visual-1 {
+  background:
+    linear-gradient(145deg, #00819a, #09627c 62%),
+    #087a8f;
+}
+
+.visual-2 {
+  background:
+    linear-gradient(145deg, #f1d5af, #0c7890 68%),
+    #087a8f;
+}
+
+.visual-3 {
+  background:
+    linear-gradient(145deg, #e5b8b7, #076d88 66%),
+    #087a8f;
+}
+
+.visual-label {
+  position: absolute;
+  inset: 28px 28px auto;
+  z-index: 1;
+  display: flex;
+  justify-content: space-between;
+  color: rgba(255, 252, 242, 0.92);
+  font-size: 13px;
+  font-weight: 300;
+  letter-spacing: 0.12em;
+}
+
+.project-info {
+  padding: 30px;
+}
+
+.project-info p,
+.project-info span,
+.strength-card p {
+  color: rgba(20, 18, 15, 0.54);
+}
+
+.project-info p {
+  margin: 0 0 12px;
+  font-size: 13px;
+  font-weight: 300;
+  letter-spacing: 0.12em;
+}
+
+.project-info h3,
+.strength-card h3 {
+  margin: 0;
+  color: #171410;
+  font-family:
+    'Noto Serif SC', 'Source Han Serif SC', 'Songti SC', SimSun, serif;
+  font-weight: 300;
+  letter-spacing: 0.02em;
+}
+
+.project-info h3 {
+  font-size: 34px;
+  line-height: 1.12;
+}
+
+.project-info span {
+  display: block;
+  max-width: 680px;
+  margin-top: 18px;
+  font-size: 15px;
+  font-weight: 300;
+  line-height: 1.8;
+}
+
+.strength-grid {
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+}
+
+.strength-card {
+  min-height: 360px;
+  padding: 30px;
+}
+
+.strength-card span {
+  display: block;
+  margin-bottom: 86px;
+  color: rgba(20, 18, 15, 0.38);
+  font-size: 13px;
+}
+
+.strength-card h3 {
+  font-size: 28px;
+  line-height: 1.14;
+}
+
+.strength-card p {
+  margin: 24px 0 0;
+  font-size: 15px;
+  font-weight: 300;
+  line-height: 1.8;
+}
+
+.closing-section {
+  display: flex;
+  min-height: 100vh;
+  align-items: center;
+  border-top: 1px solid rgba(20, 18, 15, 0.11);
+  background:
+    radial-gradient(circle at 50% 28%, rgba(0, 126, 150, 0.22), transparent 34rem),
+    linear-gradient(180deg, #ebe4d8, #f3eee5);
+}
+
+.closing-section h2 {
+  max-width: 1260px;
+  font-size: 116px;
+  line-height: 1.05;
+}
+
+.closing-actions {
+  display: flex;
+  gap: 18px;
+  margin-top: 56px;
+}
+
+.closing-actions a {
+  position: relative;
+  display: inline-flex;
+  height: 54px;
+  align-items: center;
+  border: 1px solid rgba(20, 18, 15, 0.18);
+  border-radius: 999px;
+  padding: 0 24px;
+  overflow: hidden;
+  color: rgba(20, 18, 15, 0.64);
+  font-weight: 300;
+  transition: border-color 180ms ease, color 180ms ease;
+}
+
+.closing-actions a:hover {
+  border-color: #14120f;
+  color: #f4efe6;
+}
+
